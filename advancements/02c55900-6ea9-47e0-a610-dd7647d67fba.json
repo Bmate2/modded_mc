@@ -36,7 +36,9 @@
       "spider_nest": "2026-11-08 19:49:52 +0100",
       "redwood_forest": "2026-11-08 19:43:19 +0100",
       "dune_beach": "2026-11-23 18:14:55 +0100",
+      "seasonal_forest": "2026-12-17 18:56:45 +0100",
       "lavender_field": "2026-11-08 19:44:20 +0100",
+      "pumpkin_patch": "2026-12-17 18:58:26 +0100",
       "grassland": "2026-11-08 20:18:28 +0100",
       "glowing_grotto": "2026-11-13 16:02:44 +0100"
     },
@@ -4747,6 +4749,12 @@
   "ae2:recipes/misc/tools/portable_item_cell_64k": {
     "criteria": {
       "has_energy_cell": "2026-12-17 16:35:24 +0100"
+    },
+    "done": true
+  },
+  "ae2:main/growth_accelerator": {
+    "criteria": {
+      "certus": "2026-12-17 18:47:49 +0100"
     },
     "done": true
   },
